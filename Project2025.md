@@ -4,7 +4,7 @@
 
 [Кондраков Валерий](https://vk.com/d1rty_hareee)
 
-[Пивень Егор](https://vk.com/egorpiva)
+[Пивень Егор](https://github.com/EgorPiva)
 
 [Денисов Роман](https://vk.com/jimmy333)
 
